@@ -6,6 +6,7 @@ A curated collection of custom modules and extensions developed for the PrestaSh
 
 | Module Name | Language | Description | Link |
 |:---|:---:|:---|:---:|
+| **PrestaShop AI Chatbot** | `PHP / JS` | Integrates an AI-powered chatbot (Gemini) directly into PrestaShop for customer support. | [View Repository](https://github.com/chernykh-mykhailo/prestashop-simplebot-ai) |
 | **Custom Registration Fields** | `PHP` | Allows adding custom fields to the customer registration form in PrestaShop. | [View Repository](https://github.com/chernykh-mykhailo/custom_registration_fields) |
 | **PrestaShop Importer** | `PHP` | A tool to import/sync products, categories, or other store data. | [View Repository](https://github.com/chernykh-mykhailo/prestashop_importer) |
 | **Small Banner PrestaShop** | `PHP` | Simple module to display customizable small banners/promotions on the front office. | [View Repository](https://github.com/chernykh-mykhailo/smallbanner_prestashop) |
